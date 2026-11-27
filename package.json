@@ -1,0 +1,1 @@
+{ "name": "jobrelay", "version": "1.0.0", "description": "Background job queue: priorities, delayed jobs, visibility timeouts, exponential retry, dead letters and a worker simulator.", "type": "module", "scripts": { "test": "node --test", "start": "python3 -m http.server 8795" }, "license": "MIT" }

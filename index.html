@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>JobRelay</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Martian+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="brand"><svg width="30" height="26" viewBox="0 0 30 26"><path d="M2 4h14M2 13h22M2 22h10" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><circle cx="25" cy="4" r="3" fill="var(--a)"/></svg>JobRelay</div>
+<div class="r"><label>Workers <output id="wo"></output><input id="workers" type="range" min="1" max="8" value="3"></label><label>Jobs <output id="jo"></output><input id="jobs" type="range" min="10" max="80" value="40"></label><button id="theme" aria-label="Toggle theme">◐</button></div></header>
+<main><div class="bar card"><button id="play">Play</button><input id="t" type="range" min="0" value="0"><span id="clock"></span></div>
+<div id="cols" class="cols"></div><div id="sum" class="sum card"></div></main>
+<script type="module" src="app.js"></script></body></html>

@@ -1,0 +1,13 @@
+:root{--bg:#ecebe4;--card:#f9f8f3;--ink:#1d1f1a;--mut:#767a6d;--line:#d9d8cc;--a:#6a9a00;--waiting:#b58a00;--ready:#4a6fa5;--active:#6a9a00;--done:#8a8f80;--dead:#c8442f;--code:#e3e2d8}
+[data-theme=dark]{--bg:#12140f;--card:#1b1e16;--ink:#ecefe3;--mut:#8b9080;--line:#2c3025;--a:#c5f03c;--waiting:#e7b83a;--ready:#7ea4de;--active:#c5f03c;--done:#6f7565;--dead:#ff6b52;--code:#171a12}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 Archivo,sans-serif}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 30px}.brand{display:flex;align-items:center;gap:12px;font:800 24px Archivo;letter-spacing:-.02em}.brand svg{color:var(--ink)}
+.r{display:flex;gap:22px;align-items:center}.r label{font-size:12.5px;color:var(--mut);width:140px}.r output{float:right;font:500 12px 'Martian Mono';color:var(--ink)}input[type=range]{width:100%;accent-color:var(--a)}
+button{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:9px;padding:7px 14px;font:inherit;cursor:pointer}#theme{width:36px;padding:0}
+main{padding:0 30px 30px;display:grid;gap:14px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px}
+.bar{display:flex;align-items:center;gap:16px}.bar #t{flex:1}#play{background:var(--a);color:#fff;border-color:var(--a);font-weight:700;width:76px}[data-theme=dark] #play{color:#10130a}#clock{font:500 13px 'Martian Mono';min-width:70px;text-align:right}
+.cols{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.col{background:var(--card);border:1px solid var(--line);border-radius:14px;border-top:4px solid var(--c);padding:12px 12px 14px;min-height:300px}
+.col h3{display:flex;justify-content:space-between;margin:0 0 10px;font:800 12px Archivo;letter-spacing:.12em;text-transform:uppercase;color:var(--c)}.col h3 span{font:500 14px 'Martian Mono'}
+.chips{display:flex;flex-wrap:wrap;gap:5px}.chip{font:500 11px 'Martian Mono';padding:3px 7px;border-radius:6px;background:var(--code);border:1px solid var(--line);display:flex;gap:5px}.chip.u{border-color:var(--a);box-shadow:inset 3px 0 0 var(--a)}.chip i{font-style:normal;color:var(--c)}.chip.r2{box-shadow:inset 0 -2px 0 var(--c)}
+.sum{display:flex;gap:30px;font-size:13px;color:var(--mut)}.sum b{color:var(--ink);font:500 13px 'Martian Mono'}
+@media(max-width:900px){.cols{grid-template-columns:1fr 1fr}.r label{display:none}}
